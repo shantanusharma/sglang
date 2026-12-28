@@ -11,7 +11,7 @@ import torch
 
 from sglang.test.ci.ci_register import register_cuda_ci
 
-register_cuda_ci(est_time=90, stage="extra-b", runner_config="8-gpu-h200")
+register_cuda_ci(est_time=41, stage="extra-b", runner_config="8-gpu-h200")
 
 WORLD = 8
 
